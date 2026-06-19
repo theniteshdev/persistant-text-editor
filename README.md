@@ -1,2 +1,7 @@
 # persistant-text-editor
-Basic text editor for daily use case.
+
+### Just a text editor.
+
+- Local Storage Implemented!
+
+<img src="./web-preview.png">
